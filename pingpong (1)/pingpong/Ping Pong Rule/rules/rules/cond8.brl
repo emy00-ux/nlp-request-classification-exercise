@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>cond8</name>
+  <uuid>f21f3d38-88aa-43f9-b8c2-bf227f95d42f</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[definitions  
+	set 'the ball' to a ball; 
+if
+    the sound of 'the ball' is "Ping"
+    and the numberof hits of 'the ball' is less than  10
+then
+    print "Send a Pong to ball number " + the name of 'the ball';
+    set the sound of 'the ball' to "Pong";
+    set the numberof hits of 'the ball' to the numberof hits of 'the ball'  + 1;
+]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

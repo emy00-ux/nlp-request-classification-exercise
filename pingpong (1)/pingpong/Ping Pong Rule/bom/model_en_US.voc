@@ -1,0 +1,11 @@
+# Vocabulary Properties
+uuid = fc0fb7b4-e8fe-45b5-83ad-c1cadb86522e
+
+# pingpong.Ball
+pingpong.Ball#concept.label = ball
+pingpong.Ball.name#phrase.action = set the name of {this} to {name}
+pingpong.Ball.name#phrase.navigation = {name} of {this}
+pingpong.Ball.numberofHits#phrase.action = set the numberof hits of {this} to {numberof hits}
+pingpong.Ball.numberofHits#phrase.navigation = {numberof hits} of {this}
+pingpong.Ball.sound#phrase.action = set the sound of {this} to {sound}
+pingpong.Ball.sound#phrase.navigation = {sound} of {this}

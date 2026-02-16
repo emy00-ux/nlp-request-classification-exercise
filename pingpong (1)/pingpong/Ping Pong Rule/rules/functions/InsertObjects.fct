@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.rule:Function xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.rule="http://ilog.rules.studio/model/rule.ecore">
+  <name>InsertObjects</name>
+  <uuid>a6084010-060d-45af-b40f-4556e374e68b</uuid>
+  <definition><![CDATA[System.out.println("Inserting the balls"); 
+insert new pingpong.Ball("1", "Ping"); 
+insert new pingpong.Ball("2", "Ping"); ]]></definition>
+</ilog.rules.studio.model.rule:Function>

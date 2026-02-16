@@ -1,0 +1,16 @@
+
+#loadGetterSetterAsProperties
+property origin "xom:/Ping Pong Rule//PingPongXOM"
+property uuid "fb91f094-44b8-4e42-859b-6387c3214be0"
+package pingpong;
+
+
+class Ball
+{
+    string name;
+    int numberofHits;
+    string sound
+                #update;
+    Ball(string arg1, string arg2);
+}
+
